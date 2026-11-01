@@ -13,26 +13,6 @@
  */
 window.PROJECTS = [
   {
-    slug: "bolt-lang",
-    name: "bolt-lang",
-    blurb:
-      "A toy programming language written from scratch in TypeScript, featuring an in-browser playground backed by Monaco Editor.",
-    tags: ["language", "playground", "typescript"],
-    icon: "bolt",
-    tone: "tomato",
-    url: "https://boltlang.vercel.app"
-  },
-  {
-    slug: "infinite-car-driving",
-    name: "infinite-car-driving",
-    blurb:
-      "A 3D endless highway driving simulation written in pure C++ using native Win32 API and OpenGL with real-time software audio wave synthesis.",
-    tags: ["c++", "opengl", "win32", "simulation"],
-    icon: "cube",
-    tone: "sun",
-    url: "https://github.com/4aru5h/infinite-car-driving"
-  },
-  {
     slug: "Cybersecurity-Automation-And-Intelligent-Threat-Detection",
     name: "Cybersecurity Capstone",
     blurb:
@@ -43,22 +23,33 @@ window.PROJECTS = [
     url: "https://github.com/4aru5h/Cybersecurity-Automation-And-Intelligent-Threat-Detection"
   },
   {
-    slug: "4aru5h-portfolio-cms",
-    name: "4aru5h.in Portfolio & CMS",
+    slug: "bolt-lang",
+    name: "bolt-lang",
     blurb:
-      "Personal portfolio platform with an integrated content management system admin dashboard, session auth, and interactive CTF terminal.",
-    tags: ["full-stack", "react", "node", "postgres"],
-    icon: "spark",
-    tone: "green",
-    url: "https://4aru5h.in"
+      "A toy programming language written from scratch in TypeScript, featuring an in-browser playground backed by Monaco Editor.",
+    tags: ["language", "playground", "typescript"],
+    icon: "bolt",
+    tone: "blue",
+    url: "https://boltlang.vercel.app"
   },
   {
-    slug: "social-conclave-design-prototype",
-    name: "Social Conclave",
+    slug: "sns-vocal-pitch-corrector",
+    name: "SNS Vocal Pitch Corrector",
     blurb:
-      "A homepage design prototype created for the Social Conclave conference at MPSTME, NMIMS.",
-    tags: ["design concept", "html", "css"],
-    icon: "people",
-    tone: "blue"
+      "Studio-grade digital vocal pitch correction (AutoTune) in 100% Base MATLAB using YIN pitch tracking, Wiener spectral denoising, and TD-PSOLA resynthesis.",
+    tags: ["dsp", "matlab", "audio", "signals-and-systems"],
+    icon: "wave",
+    tone: "green",
+    url: "https://github.com/4aru5h/sns-vocal-pitch-corrector"
+  },
+  {
+    slug: "infinite-car-driving",
+    name: "infinite-car-driving",
+    blurb:
+      "A 3D endless highway driving simulation written in pure C++ using native Win32 API and OpenGL with real-time software audio wave synthesis.",
+    tags: ["c++", "opengl", "win32", "simulation"],
+    icon: "cube",
+    tone: "sun",
+    url: "https://github.com/4aru5h/infinite-car-driving"
   }
 ];
