@@ -13,20 +13,10 @@
  */
 window.PROJECTS = [
   {
-    slug: "Cybersecurity-Automation-And-Intelligent-Threat-Detection",
-    name: "Cybersecurity Capstone",
-    blurb:
-      "Unified SOC automation and intelligent threat detection suite: TCP scanner, VirusTotal enrichment, dual-model ML detection, and STRIDE API.",
-    tags: ["security", "ml", "python", "devsecops"],
-    icon: "grid",
-    tone: "tomato",
-    url: "https://github.com/4aru5h/Cybersecurity-Automation-And-Intelligent-Threat-Detection"
-  },
-  {
     slug: "bolt-lang",
     name: "bolt-lang",
     blurb:
-      "A toy programming language written from scratch in TypeScript, featuring an in-browser playground backed by Monaco Editor.",
+      "A toy dynamically typed programming language in TypeScript, with a browser playground.",
     tags: ["language", "playground", "typescript"],
     icon: "bolt",
     tone: "blue",
@@ -36,20 +26,20 @@ window.PROJECTS = [
     slug: "sns-vocal-pitch-corrector",
     name: "SNS Vocal Pitch Corrector",
     blurb:
-      "Studio-grade digital vocal pitch correction (AutoTune) in 100% Base MATLAB using YIN pitch tracking, Wiener spectral denoising, and TD-PSOLA resynthesis.",
+      "Vocal pitch correction in base MATLAB without toolboxes. YIN pitch detection, Wiener noise reduction, and TD-PSOLA resynthesis.",
     tags: ["dsp", "matlab", "audio", "signals-and-systems"],
     icon: "wave",
     tone: "green",
     url: "https://github.com/4aru5h/sns-vocal-pitch-corrector"
   },
   {
-    slug: "infinite-car-driving",
-    name: "infinite-car-driving",
+    slug: "Cybersecurity-Automation-And-Intelligent-Threat-Detection",
+    name: "Cybersecurity Capstone",
     blurb:
-      "A 3D endless highway driving simulation written in pure C++ using native Win32 API and OpenGL with real-time software audio wave synthesis.",
-    tags: ["c++", "opengl", "win32", "simulation"],
-    icon: "cube",
-    tone: "sun",
-    url: "https://github.com/4aru5h/infinite-car-driving"
+      "Security tools and automation: multithreaded port scanner, threat intel enrichment, ML anomaly detection, and a Flask API.",
+    tags: ["security", "ml", "python", "devsecops"],
+    icon: "grid",
+    tone: "tomato",
+    url: "https://github.com/4aru5h/Cybersecurity-Automation-And-Intelligent-Threat-Detection"
   }
 ];
