@@ -13,6 +13,16 @@
  */
 window.PROJECTS = [
   {
+    slug: "caliper-lite",
+    name: "Caliper Lite",
+    blurb:
+      "Checks a website and its email domain for security mistakes, scores each one, and explains it in plain language. Written in Rust.",
+    tags: ["security", "rust", "cli"],
+    icon: "spark",
+    tone: "sun",
+    url: "https://github.com/4aru5h/caliper-lite"
+  },
+  {
     slug: "bolt-lang",
     name: "bolt-lang",
     blurb:
